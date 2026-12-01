@@ -1,0 +1,39 @@
+{
+  "_schema": "paratros-ledger-forecast/1: row_hash = sha256(canonicalize(hash_input)); canonicalize = keys sorted recursively, no whitespace (sidelineiq-agents src/ledger/row-hash.ts)",
+  "hash_version": 1,
+  "row_hash": "08b0efa449feaf9fc596903b39d12956581a41da350cec1f15b53385ec95a9e8",
+  "hash_input": {
+    "hash_version": 1,
+    "entry_id": "PT-2026-035",
+    "version": 1,
+    "published_at": "2026-12-01T00:26:50.281Z",
+    "trigger": null,
+    "player": "Deshaun Watson",
+    "team": "Cleveland Browns",
+    "position": "Quarterback",
+    "injury_date": "2026-11-29",
+    "reported_injury": "fractured left tibial plateau and ligament damage to his knee",
+    "source_tier": "A",
+    "source_urls": [
+      "https://nypost.com/2026/11/29/sports/browns-star-deshaun-watson-carted-off-field-after-scary-helmet-to-helmet-hit/",
+      "https://www.clevelandbrowns.com/news/deshaun-watson-to-undergo-season-ending-surgery-to-repair-fracture-and-lateral-ligaments",
+      "https://x.com/ESPNCleveland/status/2127258458378379541",
+      "https://x.com/NFL/status/2127477262777831609"
+    ],
+    "mechanism": "Contact. Q4 1:19, scrambling out of bounds, pushed into a diving defender; planted left knee hyperextended.",
+    "base_rate_row": "tibia_plateau_fracture",
+    "base_rate_strength": "thin",
+    "f1_ir": "0.9500",
+    "f2_next": "0.0100",
+    "f3_4wk": "0.0200",
+    "f4_point": 6,
+    "f4_low": 6,
+    "f4_high": 6,
+    "f5_reinjury": "0.0500",
+    "season_ending": true,
+    "what_moves_this": "IR placement resolves F1; second surgery and any further structural damage disclosed.",
+    "tier": 1
+  },
+  "confirmed_at": "2026-12-01T00:26:50.281Z",
+  "commit_of": "PT-2026-035 v1"
+}
