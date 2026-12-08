@@ -1,0 +1,38 @@
+{
+  "_schema": "paratros-ledger-forecast/1: row_hash = sha256(canonicalize(hash_input)); canonicalize = keys sorted recursively, no whitespace (sidelineiq-agents src/ledger/row-hash.ts)",
+  "hash_version": 1,
+  "row_hash": "f3778d123b059eb84dff5ee7db86d115c9736ada1fb2a277f42c0cdc97ab8187",
+  "hash_input": {
+    "hash_version": 1,
+    "entry_id": "PT-2026-039",
+    "version": 1,
+    "published_at": "2026-12-08T01:03:14.487Z",
+    "trigger": null,
+    "player": "Penei Sewell",
+    "team": "Detroit Lions",
+    "position": "Offensive Tackle",
+    "injury_date": "2026-12-06",
+    "reported_injury": "sprained MCL",
+    "source_tier": "A",
+    "source_urls": [
+      "https://www.espn.com/nfl/story/_/id/50704855/lions-all-pro-ot-penei-sewell-carted-knee-injury",
+      "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/lions-lt-penei-sewell-will-miss-at-least-six-weeks-with-mcl-sprain",
+      "https://x.com/AdamSchefter/status/2130016680143360293"
+    ],
+    "mechanism": "Indirect contact, per ESPN (not yet seen on film). Foot trapped under falling teammate Juice Scruggs on a run block; knee forced into an awkward bend. Carted off, Q1.",
+    "base_rate_row": "mcl",
+    "base_rate_strength": "moderate",
+    "f1_ir": "0.9700",
+    "f2_next": "0.0100",
+    "f3_4wk": "0.0200",
+    "f4_point": 5,
+    "f4_low": 4,
+    "f4_high": 5,
+    "f5_reinjury": "0.0100",
+    "season_ending": false,
+    "what_moves_this": "IR placement moves F1. A published grade: Grade 3 or associated ACL/meniscus injury locks F4 at 5; a fast ramp keeps the Week 18 return open. A clinched seed favors resting him in Week 18.",
+    "tier": 1
+  },
+  "confirmed_at": "2026-12-08T01:03:14.487Z",
+  "commit_of": "PT-2026-039 v1"
+}
