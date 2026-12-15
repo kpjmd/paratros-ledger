@@ -1,0 +1,37 @@
+{
+  "_schema": "paratros-ledger-forecast/1: row_hash = sha256(canonicalize(hash_input)); canonicalize = keys sorted recursively, no whitespace (sidelineiq-agents src/ledger/row-hash.ts)",
+  "hash_version": 1,
+  "row_hash": "6e0e17a3212b396c9c89ca41b0f0d1d7413db872d930c62d9431a0032f0bce69",
+  "hash_input": {
+    "hash_version": 1,
+    "entry_id": "PT-2026-041",
+    "version": 1,
+    "published_at": "2026-12-15T01:14:16.879Z",
+    "trigger": null,
+    "player": "Tucker Kraft",
+    "team": "Green Bay Packers",
+    "position": "Tight End",
+    "injury_date": "2026-12-13",
+    "reported_injury": "MCL tear",
+    "source_tier": "A",
+    "source_urls": [
+      "https://www.wric.com/sports/sports-headlines/ap-packers-tight-end-tucker-kraft-likely-out-for-the-rest-of-the-season-with-a-torn-mcl/",
+      "https://x.com/RapSheet/status/2132537309765787999"
+    ],
+    "mechanism": "After a late-Q1 catch, took a hit to the side from Bills safety Cole Bishop, landed awkwardly and was carted off.",
+    "base_rate_row": "mcl",
+    "base_rate_strength": "moderate",
+    "f1_ir": "0.8500",
+    "f2_next": "0.0100",
+    "f3_4wk": "0.0200",
+    "f4_point": 4,
+    "f4_low": 4,
+    "f4_high": 4,
+    "f5_reinjury": "0.0500",
+    "season_ending": true,
+    "what_moves_this": "A report that surgery is not needed and a late-season return is possible.",
+    "tier": 1
+  },
+  "confirmed_at": "2026-12-15T01:14:16.879Z",
+  "commit_of": "PT-2026-041 v1"
+}
