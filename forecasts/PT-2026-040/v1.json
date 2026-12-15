@@ -1,0 +1,38 @@
+{
+  "_schema": "paratros-ledger-forecast/1: row_hash = sha256(canonicalize(hash_input)); canonicalize = keys sorted recursively, no whitespace (sidelineiq-agents src/ledger/row-hash.ts)",
+  "hash_version": 1,
+  "row_hash": "9735f29afadbdfc69f93388b906c33c2564bc259936d23956c7c735d6568d2cd",
+  "hash_input": {
+    "hash_version": 1,
+    "entry_id": "PT-2026-040",
+    "version": 1,
+    "published_at": "2026-12-15T00:34:17.808Z",
+    "trigger": null,
+    "player": "Devin Bush",
+    "team": "Chicago Bears",
+    "position": "Linebacker",
+    "injury_date": "2026-12-13",
+    "reported_injury": "ACL and lateral meniscus tear",
+    "source_tier": "B",
+    "source_urls": [
+      "https://bearswire.usatoday.com/story/sports/nfl/bears/2026/12/14/bears-devin-bush-injury-update-live-tracker/93228225007/",
+      "https://x.com/AdamSchefter/status/2132510795044970957",
+      "https://x.com/Schultz_Report/status/2132510147818017183"
+    ],
+    "mechanism": "Went down awkwardly defending a short pass early in Q3 at Miami and was carted off.",
+    "base_rate_row": "acl",
+    "base_rate_strength": "strong",
+    "f1_ir": "0.9000",
+    "f2_next": "0.0100",
+    "f3_4wk": "0.0100",
+    "f4_point": 4,
+    "f4_low": 4,
+    "f4_high": 4,
+    "f5_reinjury": "0.0100",
+    "season_ending": true,
+    "what_moves_this": "A report that the ACL is only partially torn and being treated without surgery.",
+    "tier": 1
+  },
+  "confirmed_at": "2026-12-15T00:34:17.808Z",
+  "commit_of": "PT-2026-040 v1"
+}
