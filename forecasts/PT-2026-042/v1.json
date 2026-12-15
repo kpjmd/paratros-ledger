@@ -1,0 +1,37 @@
+{
+  "_schema": "paratros-ledger-forecast/1: row_hash = sha256(canonicalize(hash_input)); canonicalize = keys sorted recursively, no whitespace (sidelineiq-agents src/ledger/row-hash.ts)",
+  "hash_version": 1,
+  "row_hash": "f04d06e44b10b22256811437c781a66cf57fc9e34af1deca77a010a4b288caa0",
+  "hash_input": {
+    "hash_version": 1,
+    "entry_id": "PT-2026-042",
+    "version": 1,
+    "published_at": "2026-12-15T01:15:30.092Z",
+    "trigger": null,
+    "player": "Stephen Carlson",
+    "team": "Chicago Bears",
+    "position": "Tight End",
+    "injury_date": "2026-12-13",
+    "reported_injury": "ACL tear",
+    "source_tier": "A",
+    "source_urls": [
+      "https://www.nbcchicago.com/chicago-sports-bears-sox-cubs-bulls-blackhawks/stephen-carlson-injury-update-how-serious-is-it-new-report-reveals-latest/4029209/",
+      "https://x.com/RapSheet/status/2132527686840897730"
+    ],
+    "mechanism": "Hit in the knee on a third-down play on the Bears' first drive. Helped to the sideline, then carted to the locker room.",
+    "base_rate_row": "acl",
+    "base_rate_strength": "strong",
+    "f1_ir": "0.9000",
+    "f2_next": "0.0100",
+    "f3_4wk": "0.0100",
+    "f4_point": 4,
+    "f4_low": 4,
+    "f4_high": 4,
+    "f5_reinjury": "0.0500",
+    "season_ending": true,
+    "what_moves_this": "Report of injury not requiring surgery.",
+    "tier": 2
+  },
+  "confirmed_at": "2026-12-15T01:15:30.092Z",
+  "commit_of": "PT-2026-042 v1"
+}
