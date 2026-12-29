@@ -1,0 +1,37 @@
+{
+  "_schema": "paratros-ledger-forecast/1: row_hash = sha256(canonicalize(hash_input)); canonicalize = keys sorted recursively, no whitespace (sidelineiq-agents src/ledger/row-hash.ts)",
+  "hash_version": 1,
+  "row_hash": "f58db4c48d46653c97eb4541700180cf71a38f243d2b75b782b47149679fd768",
+  "hash_input": {
+    "hash_version": 1,
+    "entry_id": "PT-2026-046",
+    "version": 1,
+    "published_at": "2026-12-29T06:05:59.978Z",
+    "trigger": null,
+    "player": "Geno Smith",
+    "team": "New York Jets",
+    "position": "Quarterback",
+    "injury_date": "2026-12-27",
+    "reported_injury": "Low-grade MCL sprain, left knee; not ruled out for Week 17 (per Ian Rapoport)",
+    "source_tier": "B",
+    "source_urls": [
+      "https://abcnews.com/Sports/wireStory/jets-evaluating-knee-injury-geno-smith-wholl-start-139215814",
+      "https://x.com/RapSheet/status/2137697811517055295"
+    ],
+    "mechanism": "Contact. Late Q1, Patriots DT Milton Williams rolled into his lower left leg (per AP). Did not return.",
+    "base_rate_row": "mcl",
+    "base_rate_strength": "moderate",
+    "f1_ir": "0.0500",
+    "f2_next": "0.4000",
+    "f3_4wk": "0.9500",
+    "f4_point": 1,
+    "f4_low": 0,
+    "f4_high": 1,
+    "f5_reinjury": "0.1000",
+    "season_ending": false,
+    "what_moves_this": "Practice participation Wed–Fri; a team decision to start Klubnik; any report of a higher grade.",
+    "tier": 2
+  },
+  "confirmed_at": "2026-12-29T06:05:59.978Z",
+  "commit_of": "PT-2026-046 v1"
+}
