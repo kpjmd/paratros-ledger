@@ -1,0 +1,38 @@
+{
+  "_schema": "paratros-ledger-forecast/1: row_hash = sha256(canonicalize(hash_input)); canonicalize = keys sorted recursively, no whitespace (sidelineiq-agents src/ledger/row-hash.ts)",
+  "hash_version": 1,
+  "row_hash": "7510261687406b535f90f4cd87f010f17f57788875a2a07a90adcc95b34e865b",
+  "hash_input": {
+    "hash_version": 1,
+    "entry_id": "PT-2026-045",
+    "version": 1,
+    "published_at": "2026-12-29T06:03:39.834Z",
+    "trigger": null,
+    "player": "Shavon Revel Jr.",
+    "team": "Dallas Cowboys",
+    "position": "Cornerback",
+    "injury_date": "2026-12-27",
+    "reported_injury": "Dislocated left ankle; season over (per owner Jerry Jones)",
+    "source_tier": "A",
+    "source_urls": [
+      "https://www.dailymail.com/sport/nfl/article-16396915/dallas-cowboys-shavon-revel-medical-scare.html",
+      "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/cowboys-db-shavon-revel-dislocated-his-ankle-sunday-night",
+      "https://x.com/RapSheet/status/2137510278359372124"
+    ],
+    "mechanism": "Kickoff coverage, 44 seconds left in Q1: went down trying to tackle returner Josh Cameron, grabbing at his left ankle. Carted off in a vacuum splint (per NBC Sports).",
+    "base_rate_row": "ankle_dislocation",
+    "base_rate_strength": "thin",
+    "f1_ir": "0.9000",
+    "f2_next": "0.0100",
+    "f3_4wk": "0.0100",
+    "f4_point": 2,
+    "f4_low": 2,
+    "f4_high": 2,
+    "f5_reinjury": "0.0500",
+    "season_ending": true,
+    "what_moves_this": "IR placement; no update reopens a return this season.",
+    "tier": 1
+  },
+  "confirmed_at": "2026-12-29T06:03:39.834Z",
+  "commit_of": "PT-2026-045 v1"
+}
